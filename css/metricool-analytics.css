@@ -1,0 +1,29 @@
+[data-site-analytics]:not([hidden]) {
+  margin-block: 1rem;
+  padding-block: .75rem;
+  border-block-start: 1px solid currentColor;
+  text-align: left;
+}
+[data-site-analytics] p { margin: .3rem 0; }
+.site-analytics__controls {
+  display: flex;
+  gap: .6rem;
+  flex-wrap: wrap;
+  margin-block: .5rem;
+}
+.site-analytics__controls button {
+  font: inherit;
+  padding: .4rem .65rem;
+  min-height: 44px;
+  color: #172538;
+  background: #fffdf8;
+  border: 2px solid #765510;
+  border-radius: .25rem;
+  cursor: pointer;
+}
+.site-analytics__controls button[aria-pressed="true"] { background: #ffdc78; }
+.site-analytics__controls button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.site-analytics__controls button:disabled { opacity: .65; cursor: default; }
